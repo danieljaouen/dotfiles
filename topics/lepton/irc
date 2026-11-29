@@ -1,0 +1,6 @@
+network libera-tor palladium.libera.chat 6697 tor
+cert libera-tor ~/.config/lepton/irc-certs/libera.pem
+cert libera ~/.config/lepton/irc-certs/libera.pem
+autoconnect libera-tor
+autojoin libera-tor #lepton
+log on
