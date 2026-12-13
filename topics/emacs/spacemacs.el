@@ -4,7 +4,8 @@
   (setq-default
    dotspacemacs-ask-for-lazy-installation nil
    dotspacemacs-configuration-layers
-   '(toml
+   '(systemd
+     toml
      ansible
      (auto-completion :variables
                       auto-completion-enable-sort-by-usage t
