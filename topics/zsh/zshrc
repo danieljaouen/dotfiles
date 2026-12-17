@@ -213,6 +213,10 @@ function bug {
     bundle gem $1 --bin --test
 }
 # /ruby/rails ------------------------------------------------------------- }}}
+
+# weather
+alias weather='curl wttr.in/Rochester'
+
 # Local Configuration ----------------------------------------------------- {{{
 if [[ -s $HOME/.zshrc.local ]]; then
     source $HOME/.zshrc.local
